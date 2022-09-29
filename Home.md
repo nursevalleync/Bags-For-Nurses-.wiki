@@ -21,5 +21,7 @@ Nurses need to be able to move quickly and easily while carrying all the necessa
 Resources:
 
 https://www.nursetheory.com/best-medical-bags-totes-for-nurses/
+
 https://testprepnerds.com/nclex/best-nursing-bags/
+
 https://www.pinterest.com/pin/858428378950620070/
